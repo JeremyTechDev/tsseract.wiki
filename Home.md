@@ -1,8 +1,6 @@
-<p align="center">
-  <img src='./static/Main-aside/logo_transparent_background.png' height='200' /> 
-</p>
+# Tsseact
 
-Tsseract in a social media app were can create content and earn money 💸 with it.
+Tsseract is a social media app where can create content and earn money 💸 with it.
 
 ## Folder Structure 🗂️
 
